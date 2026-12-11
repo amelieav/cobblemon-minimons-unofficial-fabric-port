@@ -53,7 +53,7 @@ public class MinimonDisplayBlockEntityRenderer implements BlockEntityRenderer<Mi
    private final Map<BlockPos, Integer> lastGameTickMap = new HashMap<>();
    private static boolean shadowDisabled = false;
    private final EntityRenderDispatcher entityRenderDispatcher;
-   private static final float FIT_SIZE = 0.8F;
+   private static final float FIT_SIZE = 0.6F;
    private static int nextFakeId = 0;
    private static long lastLogTime = 0L;
    private static final Map<String, Long> failedUntil = new HashMap<>();
@@ -275,8 +275,9 @@ public class MinimonDisplayBlockEntityRenderer implements BlockEntityRenderer<Mi
          // Normalise by hitbox so every Pokemon fills ~FIT_SIZE blocks; slider (default 0.15) stays a relative multiplier.
          float natural = Math.max(Math.max(pokemonEntity.getBbHeight(), pokemonEntity.getBbWidth()), 0.1F);
          state.scale = data.getScale() / 0.15F * FIT_SIZE / natural;
+         // Cobblemon bakes light from the entity position; sample the air above the block, not world origin
+         pokemonEntity.snapTo(pos.getX() + 0.5, pos.getY() + 1.0, pos.getZ() + 0.5);
          EntityRenderState entityState = this.entityRenderDispatcher.extractEntity(pokemonEntity, partialTick);
-         entityState.lightCoords = state.lightCoords;
          entityState.shadowRadius = 0.0F;
          entityState.shadowPieces.clear();
          entityState.nameTag = null;
