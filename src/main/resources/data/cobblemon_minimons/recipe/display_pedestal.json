@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    " D ",
+    " S "
+  ],
+  "key": {
+    "S": "minecraft:polished_deepslate_slab",
+    "D": "minecraft:polished_deepslate"
+  },
+  "result": {
+    "id": "cobblemon_minimons:display_pedestal",
+    "count": 1
+  }
+}

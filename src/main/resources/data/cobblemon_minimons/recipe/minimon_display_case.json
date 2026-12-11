@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    " G ",
+    " S "
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "S": "minecraft:polished_deepslate_slab"
+  },
+  "result": {
+    "id": "cobblemon_minimons:minimon_display_case",
+    "count": 1
+  }
+}

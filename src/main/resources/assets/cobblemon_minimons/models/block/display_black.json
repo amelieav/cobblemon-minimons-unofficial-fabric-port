@@ -1,0 +1,7 @@
+{
+	"parent": "cobblemon_minimons:block/display",
+	"textures": {
+		"0": "cobblemon_minimons:block/display1_black",
+		"particle": "cobblemon_minimons:block/display1_black"
+	}
+}

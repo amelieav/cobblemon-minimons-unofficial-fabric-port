@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblemon_minimons",
+  "version": "1.2.6+26.3",
+  "name": "Cobblemon Minimons",
+  "description": "Capture and display mini 3D Pokemon models as decorations!",
+  "authors": [
+    "Raguto & Yemagh"
+  ],
+  "contact": {
+    "homepage": "https://github.com/Raguto/minimons"
+  },
+  "license": "All Rights Reserved",
+  "icon": "assets/cobblemon_minimons/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.minimons.Minimons"
+    ],
+    "client": [
+      "com.minimons.client.MinimonClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "cobblemon": ">=1.8.0"
+  }
+}
